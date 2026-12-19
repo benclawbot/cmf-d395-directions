@@ -1,0 +1,2 @@
+# Optional, only for the real advertisement scan; Python 3.11+ recommended.
+bleak==3.0.2
